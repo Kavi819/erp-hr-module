@@ -8,5 +8,5 @@ Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:sanctum');
 
-// Me tika aluthen ekathu karanna
+// This comment was added in the developer branch
 Route::post('/employees', [EmployeeController::class, 'register']);
